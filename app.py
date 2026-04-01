@@ -1,16 +1,4 @@
-"""
-╔══════════════════════════════════════════════════════════════════╗
-║   STOCK FUND INVESTMENT ANALYZER — LSTM + Streamlit              ║
-║   Compatible: Python 3.8+                                        ║
-║                                                                  ║
-║   STEP 1 — Install dependencies:                                 ║
-║     pip install streamlit yfinance pandas numpy plotly           ║
-║     pip install scikit-learn                                     ║
-║                                                                  ║
-║   STEP 2 — Run:                                                  ║
-║     streamlit run app.py                                         ║
-╚══════════════════════════════════════════════════════════════════╝
-"""
+
 
 import sys
 import warnings
